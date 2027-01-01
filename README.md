@@ -2,6 +2,10 @@
 
 [![CI](https://github.com/AtharvShinde2004/flowforge-ops/actions/workflows/ci.yml/badge.svg)](https://github.com/AtharvShinde2004/flowforge-ops/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/AtharvShinde2004/flowforge-ops/actions/workflows/codeql.yml/badge.svg)](https://github.com/AtharvShinde2004/flowforge-ops/actions/workflows/codeql.yml)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-10B981?logo=vercel)](https://flowforge-ops-six.vercel.app)
+
+- **Live App:** [https://flowforge-ops-six.vercel.app](https://flowforge-ops-six.vercel.app)
+- **Health Endpoint:** [https://flowforge-ops-six.vercel.app/api/health](https://flowforge-ops-six.vercel.app/api/health)
 
 **FlowForge Ops** is a full-stack **Next.js 15 (App Router) + TypeScript** workflow automation platform inspired by production n8n / webhook operations pipelines. It includes **constant-time HMAC-SHA256 webhook verification**, **replay-safe idempotency deduplication**, an **interactive DAG node builder**, **execution trace waterfalls with DLQ retry**, a **built-in CRM/Sheet/Email sink**, and **server-enforced RBAC with SHA-256 hashed API keys**.
 
